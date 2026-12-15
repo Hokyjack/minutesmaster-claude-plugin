@@ -1,7 +1,7 @@
 {
   "name": "minutesmaster",
   "displayName": "MinutesMaster",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Work with your MinutesMaster meetings in Claude: search and read transcripts, minutes, decisions and action items, cite the exact moment, draft follow-ups and digests, and record or import meetings with your permission (the meeting bot is visible to everyone and says in the chat that it records).",
   "author": {
     "name": "MinutesMaster",

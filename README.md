@@ -23,8 +23,10 @@ MinutesMaster MCP server's tools.
   signed-in user can see, within the permissions approved on the consent screen (read meetings; organize and
   edit; send bots and import, which spends credits).
 - MinutesMaster logs each call's tool name, status, duration and client name, not the tool arguments.
-- The `ask_meetings` tool sends the question and relevant meeting excerpts to MinutesMaster's AI model
-  provider to write the answer; the question and answer are saved in the user's Ask MinutesMaster history.
+- **Another AI model writes some answers.** The answers of `ask_meetings`, the meeting minutes and the
+  translations are written by an AI model that MinutesMaster runs through its AI provider, OpenRouter: the
+  question and the relevant meeting excerpts are sent there to write the answer, and the question and answer are
+  saved in the user's Ask MinutesMaster history. Claude itself only reads and passes on what the tools return.
 - Privacy policy: https://www.minutesmaster.ai/privacy
 
 ## Install
