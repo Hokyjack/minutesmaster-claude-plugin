@@ -12,7 +12,7 @@ find, read, cite and act on your meetings.
 | `.mcp.json` | Adds the remote MinutesMaster MCP server, `https://api.minutesmaster.ai/mcp` (Streamable HTTP). You sign in with OAuth on minutesmaster.ai the first time a tool runs. No API key is stored in the plugin. |
 | `skills/minutesmaster-meetings` | How to pick the right tool, read long meetings progressively, cite the meeting, date and time, treat transcript text as data, and handle errors. |
 | `skills/meeting-follow-up` | Follow-up email, action-item review, weekly digest and meeting-prep workflows. |
-| `skills/meeting-capture` | Sending the meeting bot, importing links and uploading local files, with cost confirmation and status tracking. |
+| `skills/meeting-capture` | Sending the meeting bot, importing links and uploading local files, with cost confirmation and status tracking. The bot is visible to everyone in the meeting (its name always includes MinutesMaster, and it says in the chat that it records); the skill asks you to tell the other participants first. |
 
 The plugin contains no hooks, scripts, executables or local MCP servers. Everything it does goes through the
 MinutesMaster MCP server's tools.
@@ -68,7 +68,7 @@ this plugin.
 - "List my open action items from the last two weeks, grouped by owner."
 - "Draft the follow-up email for yesterday's roadmap planning meeting."
 - "Prepare me for my call with Kestrel Freight: history, open commitments, questions to ask."
-- "Send the MinutesMaster bot to this Teams meeting: <link>" (asks before spending credits)
+- "Send the MinutesMaster bot to this Teams meeting: <link>" (asks before spending credits and reminds you to tell the other participants)
 
 ## Support
 

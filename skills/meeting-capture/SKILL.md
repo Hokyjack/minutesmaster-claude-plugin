@@ -23,6 +23,10 @@ These actions spend the user's MinutesMaster credits (1 credit = 30 minutes of a
 
 ## Meeting bot (Zoom, Google Meet, Microsoft Teams)
 
+- **The people in the meeting must know they are recorded.** The bot is visible: it joins as a participant whose
+  name always includes "MinutesMaster", and as it joins it says in the meeting chat that it will record and
+  transcribe the meeting. Before sending it, ask the user to tell the other participants (and to get their consent
+  where the law requires it). Never send a bot to a meeting the user isn't part of or hasn't been asked to record.
 - `send_meeting_bot(meeting_url, title?, language?)`. Pass the meeting link exactly as the user gave it.
 - Teams and Google Meet keep the bot in the lobby: tell the user someone in the meeting must admit it.
 - Track it with `get_meeting_status(meeting_id)`; respect `poll_after_seconds` instead of polling in a tight loop.
