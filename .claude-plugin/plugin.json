@@ -1,14 +1,14 @@
 {
   "name": "minutesmaster",
   "displayName": "MinutesMaster",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Work with your MinutesMaster meetings in Claude: search and read transcripts, minutes, decisions and action items, cite the exact moment, draft follow-ups and digests, and record or import meetings with your permission (the meeting bot is visible to everyone and says in the chat that it records).",
   "author": {
     "name": "MinutesMaster",
     "email": "info@minutesmaster.ai",
     "url": "https://www.minutesmaster.ai"
   },
-  "homepage": "https://www.minutesmaster.ai/ai-agents",
+  "homepage": "https://www.minutesmaster.ai",
   "license": "MIT",
   "keywords": [
     "meetings",
@@ -17,9 +17,15 @@
     "action items",
     "mcp"
   ],
-  "documentationUrl": "https://www.minutesmaster.ai/ai-agents",
+  "documentationUrl": "https://www.minutesmaster.ai/support",
   "supportUrl": "https://www.minutesmaster.ai/support",
   "privacyPolicyUrl": "https://www.minutesmaster.ai/privacy",
   "termsOfServiceUrl": "https://www.minutesmaster.ai/terms",
-  "repository": "https://github.com/Hokyjack/minutesmaster-claude-plugin"
+  "repository": "https://github.com/Hokyjack/minutesmaster-claude-plugin",
+  "mcpServers": {
+    "minutesmaster": {
+      "type": "http",
+      "url": "https://api.minutesmaster.ai/mcp"
+    }
+  }
 }

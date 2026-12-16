@@ -28,11 +28,11 @@ Everything the plugin does goes through the MinutesMaster server's tools.
   saved in the user's Ask MinutesMaster history. Claude itself only reads and passes on what the tools return.
 - Privacy policy: https://www.minutesmaster.ai/privacy
 
-## Getting started
+## Signing in
 
-Add **MinutesMaster** from the Claude plugin directory. The first time a tool runs, you sign in on
-minutesmaster.ai and choose what Claude may do: read meetings; organize and edit; send bots and import
-recordings. You can disconnect at any time in your MinutesMaster account.
+The first time a tool runs, you sign in on minutesmaster.ai and choose what Claude may do: read
+meetings; organize and edit; send bots and import recordings. You can disconnect at any time in your
+MinutesMaster account.
 
 ## Example prompts
 
@@ -44,9 +44,8 @@ recordings. You can disconnect at any time in your MinutesMaster account.
 
 ## Support
 
-- Setup guide and tool list: https://www.minutesmaster.ai/ai-agents
 - Support: info@minutesmaster.ai (https://www.minutesmaster.ai/support)
-- Disconnect or revoke access any time: https://www.minutesmaster.ai/dashboard/ai-agents
+- Disconnect or revoke access any time in your MinutesMaster account settings.
 
 ## License
 
